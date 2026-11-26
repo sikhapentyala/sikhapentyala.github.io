@@ -41,6 +41,15 @@ const PUBLICATIONS = [
   /* ---------------------------- 2026 ---------------------------- */
 
   {
+    title: "GPU-Accelerated Secure Inference for Drug-Target Interaction Prediction",
+    authors: "S. Pentyala, S. Golob, D. Filienko, M. Kao, M. De Cock",
+    venue: "arXiv", year: 2026, kind: "preprint",
+    areas: ["privacy", "aiforgood"],
+    note: "1st place, iDASH 2026 Track III",
+    url: "https://arxiv.org/abs/2611.25664",
+  },
+
+  {
     /* hidden: true  ->  featured under Privacy & Context on the research
        page, but kept off the publications list. Delete that line to list it. */
     title: "Who's Asking? Audience-Conditioned Privatization",
@@ -157,9 +166,13 @@ const PUBLICATIONS = [
     areas: ["synthetic", "auditing", "aiforgood"],
   },
   {
-    title: "Towards Useful and Private Synthetic Omics: Community Benchmarking of Generative Models for Transcriptomics Data",
+    /* CHECK: Scholar lists this in Genome Biology 2026 under the title
+       "Community benchmarking of generative models for privacy-preserving
+       synthetic bulk RNA-seq data generation". Confirm the final title and
+       whether you are on the author list of the journal version. */
+    title: "Community Benchmarking of Generative Models for Privacy-Preserving Synthetic Bulk RNA-seq Data Generation",
     authors: "H. Ozturk, T. Afonja, J. Jalko, R. Binkyte, et al., S. Menzies*, S. Pentyala, D. Filienko, S. Golob, P. McKeever, J. Banerjee, L. Foschini, M. De Cock, et al.",
-    venue: "arXiv", year: 2026, kind: "preprint",
+    venue: "Genome Biology", year: 2026, kind: "journal",
     areas: ["synthetic", "privacy", "aiforgood"],
   },
   {
