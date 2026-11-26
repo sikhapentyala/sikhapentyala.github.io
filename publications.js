@@ -21,6 +21,9 @@
      note     (optional)  e.g. "4% acceptance". Shown in grey.
      url      (optional)  Link to the paper.
      selected (optional)  true  ->  also shows on the home page.
+     lab      (optional)  true  ->  also shows under Papers on the
+                          lab page. Use it for work done with
+                          current lab members.
    ============================================================ */
 
 /* The research areas. These become the filter tabs, in this order,
@@ -45,6 +48,7 @@ const PUBLICATIONS = [
     authors: "S. Pentyala, S. Golob, D. Filienko, M. Kao, M. De Cock",
     venue: "arXiv", year: 2026, kind: "preprint",
     areas: ["privacy", "aiforgood"],
+    lab: true,
     note: "1st place, iDASH 2026 Track III",
     url: "https://arxiv.org/abs/2611.25664",
   },
@@ -56,6 +60,7 @@ const PUBLICATIONS = [
     authors: "D. Filienko, A. Bagalkotkar, X. Vongsathorn, S. Pentyala",
     venue: "arXiv", year: 2026, kind: "preprint",
     areas: ["privacy"],
+    lab: true,
     featured: ["context"],
     hidden: true,
     url: "https://arxiv.org/abs/2611.08884",
@@ -74,6 +79,7 @@ const PUBLICATIONS = [
     authors: "D. Filienko,  S. Pentyala, M. De Cock,",
     venue: "Beyond Private Training: The New Landscape of AI Privacy (InfPriv) @ NeurIPS", year: 2026, kind: "workshop",
     areas: ["synthetic", "auditing", "privacy"],
+    lab: true,
     featured: ["trustworthy"],
   },
 
@@ -82,6 +88,7 @@ const PUBLICATIONS = [
     authors: "D. Filienko, M. De Cock, S. Pentyala",
     venue: "Journal of Computational Biology", year: 2026, kind: "journal",
     areas: ["synthetic", "privacy", "aiforgood"],
+    lab: true,
     featured: ["sdg"],
     selected: true,
   },

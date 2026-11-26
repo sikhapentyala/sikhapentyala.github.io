@@ -154,6 +154,14 @@ function renderThemePubs() {
   });
 }
 
+/* Lab page: papers produced with current lab members (`lab: true`). */
+function renderLabPubs() {
+  const el = document.getElementById("lab-pubs");
+  if (!el) return;
+  const items = PUBLICATIONS.filter(p => p.lab).sort(byYear);
+  el.innerHTML = items.length ? pubUL(items, false) : "";
+}
+
 function renderNews() {
   const el = document.getElementById("news");
   if (!el) return;
